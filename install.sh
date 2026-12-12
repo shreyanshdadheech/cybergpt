@@ -1,5 +1,5 @@
 #!/bin/bash
-# BugHunter AI — One-command installer
+# CyberGPT — One-command installer
 set -e
 
 RED='\033[0;31m'
@@ -57,7 +57,7 @@ if [ $MISSING -eq 1 ]; then
 fi
 
 echo ""
-echo -e "${BOLD}Installing BugHunter AI...${NC}"
+echo -e "${BOLD}Installing CyberGPT...${NC}"
 
 # Copy skill
 SKILL_DIR="$HOME/.claude/skills/BugBountyFramework"
@@ -94,7 +94,7 @@ chmod +x "$SKILL_DIR/Tools/"*.ts 2>/dev/null || true
 echo -e "  ${GREEN}[OK]${NC} Tools marked executable"
 
 echo ""
-echo -e "${GREEN}${BOLD}BugHunter AI installed successfully!${NC}"
+echo -e "${GREEN}${BOLD}CyberGPT installed successfully!${NC}"
 echo ""
 echo -e "${BOLD}Quick Start:${NC}"
 echo ""

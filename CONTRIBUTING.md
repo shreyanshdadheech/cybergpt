@@ -1,4 +1,4 @@
-# Contributing to BugHunter AI
+# Contributing to CyberGPT
 
 Thanks for your interest in contributing! Here's how to get started.
 
@@ -32,8 +32,8 @@ TypeScript tools go in `skills/BugBountyFramework/Tools/`. Requirements:
 ## Development Setup
 
 ```bash
-git clone https://github.com/h4ckologic/bughunter-ai.git
-cd bughunter-ai
+git clone https://github.com/shreyanshdadheech/cybergpt.git
+cd cybergpt
 ./install.sh
 ```
 
@@ -54,7 +54,7 @@ cd bughunter-ai
 
 ## Responsible Disclosure
 
-If you find a security issue in BugHunter AI itself (not in targets you're testing), please report it privately via GitHub Security Advisories rather than opening a public issue.
+If you find a security issue in CyberGPT itself (not in targets you're testing), please report it privately via GitHub Security Advisories rather than opening a public issue.
 
 ## License
 

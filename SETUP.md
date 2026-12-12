@@ -1,6 +1,6 @@
-# BugHunter AI — Complete Setup Guide
+# CyberGPT — Complete Setup Guide
 
-This guide walks you through replicating the **full BugHunter AI infrastructure** — including PAI (Personal AI Infrastructure), Superpowers, security skills, MCP servers, hooks, agents, and the voice system. Follow every step in order.
+This guide walks you through replicating the **full CyberGPT infrastructure** — including PAI (Personal AI Infrastructure), Superpowers, security skills, MCP servers, hooks, agents, and the voice system. Follow every step in order.
 
 ---
 
@@ -11,7 +11,7 @@ This guide walks you through replicating the **full BugHunter AI infrastructure*
 3. [Configure Your Identity](#3-configure-your-identity)
 4. [Install Plugins](#4-install-plugins)
 5. [Configure MCP Servers](#5-configure-mcp-servers)
-6. [Install BugHunter AI](#6-install-bughunter-ai)
+6. [Install CyberGPT](#6-install-cybergpt)
 7. [Install Security Recon Tools](#7-install-security-recon-tools)
 8. [Configure Burp Suite](#8-configure-burp-suite)
 9. [Install Optional Security MCPs](#9-install-optional-security-mcps)
@@ -165,7 +165,7 @@ Edit `~/.claude/settings.json` and update these sections:
 
 ### Security Researcher Mode
 
-To enable offensive security capabilities (required for BugHunter AI):
+To enable offensive security capabilities (required for CyberGPT):
 
 ```json
 "securityResearcher": {
@@ -310,12 +310,12 @@ Ensure `settings.json` has:
 
 ---
 
-## 6. Install BugHunter AI
+## 6. Install CyberGPT
 
 ```bash
-# Clone the BugHunter AI repo
-git clone https://github.com/h4ckologic/bughunter-ai.git
-cd bughunter-ai
+# Clone the CyberGPT repo
+git clone https://github.com/shreyanshdadheech/cybergpt.git
+cd cybergpt
 
 # Run the installer
 ./install.sh
@@ -345,7 +345,7 @@ echo "# Effective Techniques" > ~/.claude/MEMORY/BugBounty/LearningLogs/effectiv
 chmod +x ~/.claude/skills/BugBountyFramework/Tools/*.ts
 ```
 
-### Verify BugHunter AI
+### Verify CyberGPT
 
 ```bash
 # Check skill installed
@@ -396,7 +396,7 @@ subfinder -version && httpx -version && nuclei -version && ffuf -version
 
 ## 8. Configure Burp Suite
 
-BugHunter AI integrates with Burp Suite via a custom MCP bridge.
+CyberGPT integrates with Burp Suite via a custom MCP bridge.
 
 ### Enable Burp REST API
 
@@ -606,7 +606,7 @@ echo "Agents: $(ls ~/.claude/agents/*.md 2>/dev/null | wc -l | tr -d ' ')"
 echo "PAI SKILL.md: $(test -f ~/.claude/skills/PAI/SKILL.md && echo 'OK' || echo 'MISSING')"
 
 echo ""
-echo "=== BugHunter AI ==="
+echo "=== CyberGPT ==="
 echo "Skill: $(test -f ~/.claude/skills/BugBountyFramework/SKILL.md && echo 'OK' || echo 'MISSING')"
 echo "Agents: $(ls ~/.claude/skills/BugBountyFramework/Agents/ | wc -l | tr -d ' ')"
 echo "Tools: $(ls ~/.claude/skills/BugBountyFramework/Tools/ | wc -l | tr -d ' ')"
@@ -648,7 +648,7 @@ Hooks: 20
 Agents: 13
 PAI SKILL.md: OK
 
-=== BugHunter AI ===
+=== CyberGPT ===
 Skill: OK
 Agents: 20
 Tools: 6
@@ -677,7 +677,7 @@ sqlmap: OK
 # Start Claude Code
 claude
 
-# Test BugHunter AI is loaded
+# Test CyberGPT is loaded
 # Type: hunt --help
 
 # Test a hunt against a test target
@@ -729,7 +729,7 @@ export PATH="${PATH}:${GOPATH}/bin"
 | `~/.claude/CLAUDE.md` | Yes | Entry point |
 | `~/.claude/.mcp.json` | Yes | MCP server configuration |
 | `~/.claude/skills/PAI/SKILL.md` | Yes | PAI core skill |
-| `~/.claude/skills/BugBountyFramework/SKILL.md` | Yes | BugHunter AI skill |
+| `~/.claude/skills/BugBountyFramework/SKILL.md` | Yes | CyberGPT skill |
 | `~/.claude/hooks/*.hook.ts` | Yes | Lifecycle hooks |
 | `~/.claude/hooks/handlers/*.ts` | Yes | Hook handlers |
 | `~/.claude/hooks/lib/*.ts` | Yes | Shared hook libraries |
@@ -774,7 +774,7 @@ These 16 security skills are installed automatically with PAI:
 ls ~/.claude/skills/BugBountyFramework/SKILL.md
 
 # If missing, reinstall
-cd bughunter-ai
+cd cybergpt
 cp -r skills/BugBountyFramework ~/.claude/skills/BugBountyFramework
 ```
 
@@ -895,5 +895,5 @@ claude
 ---
 
 <p align="center">
-  <strong>Built with Claude Code + PAI by <a href="https://github.com/h4ckologic">h4ckologic</a></strong>
+  <strong>Built with Claude Code + PAI by <a href="https://github.com/shreyanshdadheech">shreyanshdadheech</a></strong>
 </p>

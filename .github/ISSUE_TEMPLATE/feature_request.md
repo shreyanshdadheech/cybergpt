@@ -7,7 +7,7 @@ assignees: ''
 ---
 
 ## Feature Description
-What would you like BugHunter AI to do?
+What would you like CyberGPT to do?
 
 ## Use Case
 Why is this useful? What problem does it solve?

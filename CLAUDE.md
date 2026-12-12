@@ -1,4 +1,4 @@
-# BugHunter AI — Claude Code Configuration
+# CyberGPT — Claude Code Configuration
 
 This project is a Claude Code skill for autonomous bug bounty hunting.
 

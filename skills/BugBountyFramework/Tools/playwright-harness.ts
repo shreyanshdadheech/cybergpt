@@ -24,7 +24,7 @@ const { values: args } = parseArgs({
     screenshots: { type: "string", default: "/tmp/bb-screenshots" },
     output: { type: "string", default: "/tmp/playwright-findings.json" },
     headless: { type: "boolean", default: true },
-    browser: { type: "string", default: "bughunter" }, // dev-browser instance name
+    browser: { type: "string", default: "cybergpt" }, // dev-browser instance name
   },
 });
 
@@ -439,7 +439,7 @@ async function devBrowserTestAuthBypass(protectedUrls: string[]): Promise<void> 
     console.log(JSON.stringify({ bypasses }));
   `;
 
-  const output = await $`dev-browser --browser bughunter-unauth --headless --timeout 30 <<SCRIPT
+  const output = await $`dev-browser --browser cybergpt-unauth --headless --timeout 30 <<SCRIPT
 ${script}
 SCRIPT`.quiet().nothrow();
 
@@ -541,12 +541,12 @@ async function main() {
     console.error("  --screenshots DIR     Screenshots directory (default: /tmp/bb-screenshots)");
     console.error("  --output FILE         Output file (default: /tmp/playwright-findings.json)");
     console.error("  --headless            Run headless (default: true)");
-    console.error("  --browser NAME        dev-browser instance name (default: bughunter)");
+    console.error("  --browser NAME        dev-browser instance name (default: cybergpt)");
     process.exit(1);
   }
 
   const engine = await detectEngine();
-  console.log(`[*] BugHunter Browser Harness — engine: ${engine}`);
+  console.log(`[*] CyberGPT Browser Harness — engine: ${engine}`);
   console.log(`[*] Target: ${args.target}`);
   console.log(`[*] Proxy: ${args.proxy}`);
   console.log(`[*] Mode: ${args.mode}`);

@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/images/bughunter-banner.png" alt="BugHunter AI" width="800" />
+  <img src="docs/images/cybergpt-banner.png" alt="CyberGPT" width="800" />
 </p>
 
-<h1 align="center">BugHunter AI</h1>
+<h1 align="center">CyberGPT</h1>
 
 <p align="center">
   <strong>Autonomous Bug Bounty Hunting Framework Powered by Claude Code + PAI</strong>
@@ -34,9 +34,9 @@
 
 ---
 
-## What is BugHunter AI?
+## What is CyberGPT?
 
-BugHunter AI is an **autonomous bug bounty hunting framework** that turns [Claude Code](https://docs.anthropic.com/en/docs/claude-code) into an elite security researcher. Built on top of the **PAI (Personal AI Infrastructure)** system, it combines 20 specialized vulnerability agents, 51 skills, 13 expert AI agents, 20 lifecycle hooks, and a full offensive security toolchain into a single command:
+CyberGPT is an **autonomous bug bounty hunting framework** that turns [Claude Code](https://docs.anthropic.com/en/docs/claude-code) into an elite security researcher. Built on top of the **PAI (Personal AI Infrastructure)** system, it combines 20 specialized vulnerability agents, 51 skills, 13 expert AI agents, 20 lifecycle hooks, and a full offensive security toolchain into a single command:
 
 ```bash
 # That's it. One command. Autonomous hunting.
@@ -53,9 +53,9 @@ hunt https://app.example.com
 
 ---
 
-## Why BugHunter AI?
+## Why CyberGPT?
 
-| Manual Bug Bounty | BugHunter AI |
+| Manual Bug Bounty | CyberGPT |
 |---|---|
 | Hours of recon before first payload | Autonomous recon → profiling → attack in minutes |
 | Forget where you left off between sessions | State machine checkpoints every phase — `--resume` anytime |
@@ -69,9 +69,9 @@ hunt https://app.example.com
 
 ---
 
-## The Full Stack: PAI + Superpowers + BugHunter
+## The Full Stack: PAI + Superpowers + CyberGPT
 
-BugHunter AI is not just a skill — it's part of a **complete offensive security infrastructure**. Here's what you get when you install the full setup:
+CyberGPT is not just a skill — it's part of a **complete offensive security infrastructure**. Here's what you get when you install the full setup:
 
 ### PAI (Personal AI Infrastructure) v3.0
 
@@ -297,11 +297,11 @@ flowchart TB
 
 ## Quick Start
 
-For the minimal BugHunter-only install:
+For the minimal CyberGPT-only install:
 
 ```bash
-git clone https://github.com/h4ckologic/bughunter-ai.git
-cd bughunter-ai
+git clone https://github.com/shreyanshdadheech/cybergpt.git
+cd cybergpt
 ./install.sh
 ```
 
@@ -318,7 +318,7 @@ See **[SETUP.md](SETUP.md)** for the complete, step-by-step guide to replicate t
 3. Configure your identity (DA + Principal)
 4. Install plugins (Superpowers, claude-mem, ui-ux-pro-max)
 5. Configure MCP servers (Burp, Filesystem, GitHub)
-6. Install BugHunter AI skill
+6. Install CyberGPT skill
 7. Set up optional security MCPs (Shodan, VirusTotal, NVD)
 8. Configure notifications (ntfy, Discord, Twilio)
 9. Verify the installation
@@ -343,7 +343,7 @@ hunt https://target.com --mode comprehensive  # comprehensive mode
 
 ## Agents
 
-BugHunter deploys **20 specialized agents**, each an expert in one vulnerability class:
+CyberGPT deploys **20 specialized agents**, each an expert in one vulnerability class:
 
 | Agent | Focus | Key Techniques |
 |-------|-------|----------------|
@@ -381,7 +381,7 @@ BugHunter deploys **20 specialized agents**, each an expert in one vulnerability
 Agents don't blindly scan. They receive **specific hypotheses** from the AppProfile:
 
 ```
-Traditional scanning:          BugHunter AI:
+Traditional scanning:          CyberGPT:
 "Run sqlmap on all URLs"   →   "The /api/v1/reports?filter= parameter
                                 is passed into a PostgreSQL ORDER BY
                                 clause — test time-based blind SQLi HERE"
@@ -552,7 +552,7 @@ hunt https://target.com --status
 ## Directory Structure
 
 ```
-# BugHunter AI Skill (installed to ~/.claude/skills/)
+# CyberGPT Skill (installed to ~/.claude/skills/)
 ~/.claude/skills/BugBountyFramework/
 ├── SKILL.md                     # Main skill definition (v2.0)
 ├── Agents/                      # 20 specialized vulnerability agents
@@ -651,7 +651,7 @@ hunt https://target.com --status
 
 ## How It Differs from Other Tools
 
-| Feature | BugHunter AI | Nuclei/Burp Scanner | Manual Testing |
+| Feature | CyberGPT | Nuclei/Burp Scanner | Manual Testing |
 |---------|-------------|---------------------|----------------|
 | **Intelligence** | Understands the app first, then attacks | Signature matching | Human expertise |
 | **Context** | Remembers across sessions | Stateless | Notes/memory |
@@ -675,7 +675,7 @@ This framework is designed for **authorized security testing only**:
 - Penetration tests with **signed engagement letters**
 - Your own applications in **staging/development environments**
 
-**BugHunter AI enforces scope:** The framework includes hard scope enforcement that blocks testing out-of-scope targets. Configure your scope before hunting.
+**CyberGPT enforces scope:** The framework includes hard scope enforcement that blocks testing out-of-scope targets. Configure your scope before hunting.
 
 The maintainers are not responsible for misuse. Always follow your program's rules of engagement.
 
@@ -707,7 +707,7 @@ MIT License. See [LICENSE](LICENSE) for details.
 - **[Anthropic](https://anthropic.com)** — Claude Code, the AI engine behind everything
 - **[Daniel Miessler / PAI](https://github.com/danielmiessler/PAI)** — Personal AI Infrastructure v3.0 — the foundation layer providing the Algorithm (v1.5.0), 51 skills, 13 expert agents, 20 lifecycle hooks, cross-session memory, and the structured reasoning framework that makes autonomous hunting possible
 - **[Claude Code Superpowers](https://github.com/anthropics/claude-code)** — Official Claude Code plugin enabling enhanced tool access, advanced agent orchestration with team mode, and extended MCP server integration that powers parallel agent deployment
-- **[claude-mem](https://github.com/thedotmack/claude-mem)** — Persistent cross-session memory plugin that enables BugHunter's learning system to remember techniques, patterns, and findings across hunts
+- **[claude-mem](https://github.com/thedotmack/claude-mem)** — Persistent cross-session memory plugin that enables CyberGPT's learning system to remember techniques, patterns, and findings across hunts
 - **[PortSwigger](https://portswigger.net)** — Burp Suite integration via custom MCP bridge
 - **[ProjectDiscovery](https://projectdiscovery.io)** — Nuclei, httpx, subfinder, naabu — the recon backbone
 - **[Playwright](https://playwright.dev)** — Browser automation for dynamic testing and app profiling
@@ -718,9 +718,9 @@ MIT License. See [LICENSE](LICENSE) for details.
 ---
 
 <p align="center">
-  <strong>Built with Claude Code + PAI by <a href="https://github.com/h4ckologic">h4ckologic</a></strong>
+  <strong>Built with Claude Code + PAI by <a href="https://github.com/shreyanshdadheech">shreyanshdadheech</a></strong>
 </p>
 
 <p align="center">
-  <em>If BugHunter AI helps you find bugs, give it a star!</em>
+  <em>If CyberGPT helps you find bugs, give it a star!</em>
 </p>
